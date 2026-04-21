@@ -1,0 +1,239 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+/* 通用按钮样式 */
+.btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.btn-primary {
+  background-color: #1890ff;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #40a9ff;
+}
+
+.btn-secondary {
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+.btn-secondary:hover {
+  background-color: #e0e0e0;
+}
+
+.btn-danger {
+  background-color: #ff4d4f;
+  color: white;
+}
+
+.btn-danger:hover {
+  background-color: #ff7875;
+}
+
+/* 通用卡片样式 */
+.card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 24px;
+  margin-bottom: 16px;
+}
+
+/* 通用表单样式 */
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.form-input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #d9d9d9;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: border-color 0.2s ease;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #1890ff;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);
+}
+
+/* 导航栏样式 */
+.navbar {
+  background-color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 0 24px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 64px;
+}
+
+.navbar-brand {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1890ff;
+  text-decoration: none;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 24px;
+}
+
+.navbar-link {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.navbar-link:hover {
+  color: #1890ff;
+}
+
+.navbar-link.active {
+  color: #1890ff;
+}
+
+/* 页面容器样式 */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+/* 页面标题样式 */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.page-title {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+/* 主题样式类 */
+.theme-default {
+  --primary-color: #1890ff;
+  --primary-hover: #40a9ff;
+  --secondary-color: #f0f0f0;
+  --background-color: #f5f5f5;
+  --card-background: #ffffff;
+  --text-color: #333333;
+  --border-color: #d9d9d9;
+}
+
+.theme-blue {
+  --primary-color: #1890ff;
+  --primary-hover: #40a9ff;
+  --secondary-color: #e6f7ff;
+  --background-color: #f0f8ff;
+  --card-background: #ffffff;
+  --text-color: #333333;
+  --border-color: #91d5ff;
+}
+
+.theme-green {
+  --primary-color: #52c41a;
+  --primary-hover: #73d13d;
+  --secondary-color: #f6ffed;
+  --background-color: #f0fff0;
+  --card-background: #ffffff;
+  --text-color: #333333;
+  --border-color: #b7eb8f;
+}
+
+.theme-purple {
+  --primary-color: #722ed1;
+  --primary-hover: #9254de;
+  --secondary-color: #f9f0ff;
+  --background-color: #faf0ff;
+  --card-background: #ffffff;
+  --text-color: #333333;
+  --border-color: #d3adf7;
+}
+
+.theme-orange {
+  --primary-color: #fa8c16;
+  --primary-hover: #ffa940;
+  --secondary-color: #fff7e6;
+  --background-color: #fffaf0;
+  --card-background: #ffffff;
+  --text-color: #333333;
+  --border-color: #ffd591;
+}
+
+/* 组件样式 */
+@import './components/components.css';
+
+/* 页面样式 */
+@import './pages/pages.css';
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .navbar-content {
+    flex-direction: column;
+    height: auto;
+    padding: 16px 0;
+  }
+
+  .navbar-links {
+    margin-top: 16px;
+    gap: 16px;
+  }
+
+  .page-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .card {
+    padding: 16px;
+  }
+}
