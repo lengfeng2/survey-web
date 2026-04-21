@@ -118,7 +118,13 @@ const SurveyEditor = () => {
   };
 
   const handleThemeChange = (theme: Theme) => {
-    updateSurvey({ theme });
+    if (survey) {
+      const updatedSurvey = { ...survey, theme };
+      setSurvey(updatedSurvey);
+      saveSurvey(updatedSurvey);
+      setSaveSuccess(true);
+      setTimeout(() => setSaveSuccess(false), 2000);
+    }
   };
 
   const handleScoringRulesChange = (rules: ScoringRule[]) => {
@@ -300,7 +306,13 @@ const SurveyEditor = () => {
                   <input
                     type="checkbox"
                     checked={survey.isPublished}
-                    onChange={(e) => updateSurvey({ isPublished: e.target.checked })}
+                    onChange={(e) => {
+                      const updatedSurvey = { ...survey, isPublished: e.target.checked };
+                      setSurvey(updatedSurvey);
+                      saveSurvey(updatedSurvey);
+                      setSaveSuccess(true);
+                      setTimeout(() => setSaveSuccess(false), 2000);
+                    }}
                   />
                   <span>发布问卷（发布后用户可以填写）</span>
                 </label>

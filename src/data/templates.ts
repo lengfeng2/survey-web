@@ -7,7 +7,7 @@ export const templates: SurveyTemplate[] = [
     title: '客户满意度调查',
     description: '用于收集客户对产品或服务的满意度反馈',
     category: '客户服务',
-    thumbnail: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=customer%20satisfaction%20survey%20illustration%20with%20happy%20customers%20and%20rating%20stars&image_size=square',
+    thumbnail: '',
     survey: {
       title: '客户满意度调查',
       description: '感谢您抽出宝贵时间填写此问卷，您的反馈对我们非常重要。',
@@ -102,7 +102,7 @@ export const templates: SurveyTemplate[] = [
     title: '员工敬业度调查',
     description: '了解员工对工作环境、企业文化和领导管理的看法',
     category: '人力资源',
-    thumbnail: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=employee%20engagement%20survey%20illustration%20with%20team%20working%20together%20in%20office&image_size=square',
+    thumbnail: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=team%20collaboration%20office%20work&image_size=square',
     survey: {
       title: '员工敬业度调查',
       description: '本次调查旨在了解您的工作感受，帮助我们改善工作环境。所有回答均为匿名。',
@@ -197,7 +197,7 @@ export const templates: SurveyTemplate[] = [
     title: '市场调研问卷',
     description: '用于了解消费者需求、购买行为和品牌认知',
     category: '市场调研',
-    thumbnail: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=market%20research%20survey%20illustration%20with%20charts%20graphs%20and%20business%20analysis&image_size=square',
+    thumbnail: '',
     survey: {
       title: '市场调研问卷',
       description: '我们正在进行一项市场调研，希望了解您的消费习惯和偏好。感谢您的参与！',
@@ -269,7 +269,7 @@ export const templates: SurveyTemplate[] = [
     title: '活动反馈问卷',
     description: '收集参与者对活动的评价和建议，用于改进未来活动',
     category: '活动管理',
-    thumbnail: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=event%20feedback%20survey%20illustration%20with%20conference%20event%20and%20happy%20participants&image_size=square',
+    thumbnail: '',
     survey: {
       title: '活动反馈问卷',
       description: '感谢您参加我们的活动！请花几分钟时间填写此问卷，帮助我们改进未来的活动。',

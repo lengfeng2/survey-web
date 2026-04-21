@@ -54,18 +54,27 @@ const TemplateLibrary = () => {
           {filteredTemplates.map((template) => (
             <div key={template.id} className="template-card card">
               <div className="template-thumbnail">
-                <img 
-                  src={template.thumbnail} 
-                  alt={template.title}
-                  onError={(e) => {
-                    const target = e.target as HTMLImageElement;
-                    target.style.display = 'none';
-                    const parent = target.parentElement;
-                    if (parent) {
-                      parent.innerHTML = '<div class="template-placeholder">📋</div>';
-                    }
-                  }}
-                />
+                {template.thumbnail ? (
+                  <img 
+                    src={template.thumbnail} 
+                    alt={template.title}
+                    onError={(e) => {
+                      const target = e.target as HTMLImageElement;
+                      target.style.display = 'none';
+                      const parent = target.parentElement;
+                      if (parent) {
+                        parent.innerHTML = '<div class="template-placeholder">📋</div>';
+                      }
+                    }}
+                  />
+                ) : (
+                  <div className="template-placeholder">
+                    {template.id === 'customer_satisfaction' && '😊'}
+                    {template.id === 'employee_engagement' && '👥'}
+                    {template.id === 'market_research' && '📊'}
+                    {template.id === 'event_feedback' && '🎉'}
+                  </div>
+                )}
               </div>
               <div className="template-content">
                 <div className="template-category">{template.category}</div>
