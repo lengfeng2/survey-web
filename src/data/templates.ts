@@ -102,7 +102,7 @@ export const templates: SurveyTemplate[] = [
     title: '员工敬业度调查',
     description: '了解员工对工作环境、企业文化和领导管理的看法',
     category: '人力资源',
-    thumbnail: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=team%20collaboration%20office%20work&image_size=square',
+    thumbnail: '',
     survey: {
       title: '员工敬业度调查',
       description: '本次调查旨在了解您的工作感受，帮助我们改善工作环境。所有回答均为匿名。',
